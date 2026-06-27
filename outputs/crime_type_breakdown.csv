@@ -1,0 +1,29 @@
+source_force,crime_type,count
+metropolitan,Violence And Sexual Offences,527960
+metropolitan,Anti-Social Behaviour,467162
+metropolitan,Other Theft,203595
+metropolitan,Theft From The Person,177071
+metropolitan,Vehicle Crime,175084
+metropolitan,Shoplifting,174255
+metropolitan,Public Order,113794
+metropolitan,Criminal Damage And Arson,108773
+metropolitan,Burglary,98202
+metropolitan,Drugs,95844
+metropolitan,Robbery,63578
+metropolitan,Bicycle Theft,28543
+metropolitan,Other Crime,25638
+metropolitan,Possession Of Weapons,10598
+west-midlands,Violence And Sexual Offences,264838
+west-midlands,Shoplifting,64569
+west-midlands,Vehicle Crime,56663
+west-midlands,Criminal Damage And Arson,50194
+west-midlands,Anti-Social Behaviour,47540
+west-midlands,Other Theft,40138
+west-midlands,Public Order,36659
+west-midlands,Burglary,30451
+west-midlands,Drugs,17768
+west-midlands,Robbery,13430
+west-midlands,Other Crime,13311
+west-midlands,Possession Of Weapons,13163
+west-midlands,Theft From The Person,5344
+west-midlands,Bicycle Theft,3699

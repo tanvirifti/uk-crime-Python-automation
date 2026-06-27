@@ -1,0 +1,72 @@
+2026-06-02 00:29:10 | INFO     | ============================================================
+2026-06-02 00:29:10 | INFO     | UK CRIME DATA PIPELINE STARTED
+2026-06-02 00:29:10 | INFO     | Timestamp  : 2026-06-02 00:29:10
+2026-06-02 00:29:10 | INFO     | Data dir   : data\crime_csvs
+2026-06-02 00:29:10 | INFO     | Output dir : outputs
+2026-06-02 00:29:10 | INFO     | Forces     : ['metropolitan', 'west-midlands']
+2026-06-02 00:29:10 | INFO     | Dry run    : False
+2026-06-02 00:29:10 | INFO     | ============================================================
+2026-06-02 00:29:12 | INFO     | System — python_version: Python 3.14.2
+2026-06-02 00:29:12 | INFO     | System — pandas_version: 2.3.3
+2026-06-02 00:29:12 | INFO     | System — git_commit: 8900a97
+2026-06-02 00:29:12 | INFO     | Files in data dir: 0
+2026-06-02 00:29:12 | INFO     | Discovered 48 CSV files in data\crime_csvs
+2026-06-02 00:29:12 | INFO     | pathlib.glob  : 48 files
+2026-06-02 00:29:12 | INFO     | glob.glob     : 48 files
+2026-06-02 00:29:12 | INFO     | Progress: 0/48 files (0.0%)
+2026-06-02 00:29:12 | INFO     | Loaded 2024-04-metropolitan-street.csv — 90,128 rows
+2026-06-02 00:29:13 | INFO     | Loaded 2024-04-west-midlands-street.csv — 28,495 rows
+2026-06-02 00:29:14 | INFO     | Loaded 2024-05-metropolitan-street.csv — 97,077 rows
+2026-06-02 00:29:15 | INFO     | Loaded 2024-05-west-midlands-street.csv — 31,037 rows
+2026-06-02 00:29:15 | INFO     | Loaded 2024-06-metropolitan-street.csv — 96,735 rows
+2026-06-02 00:29:16 | INFO     | Loaded 2024-06-west-midlands-street.csv — 29,865 rows
+2026-06-02 00:29:17 | INFO     | Loaded 2024-07-metropolitan-street.csv — 100,241 rows
+2026-06-02 00:29:18 | INFO     | Loaded 2024-07-west-midlands-street.csv — 31,636 rows
+2026-06-02 00:29:19 | INFO     | Loaded 2024-08-metropolitan-street.csv — 97,529 rows
+2026-06-02 00:29:19 | INFO     | Loaded 2024-08-west-midlands-street.csv — 29,180 rows
+2026-06-02 00:29:20 | INFO     | Loaded 2024-09-metropolitan-street.csv — 93,981 rows
+2026-06-02 00:29:21 | INFO     | Loaded 2024-09-west-midlands-street.csv — 28,635 rows
+2026-06-02 00:29:22 | INFO     | Progress: 12/48 files (25.0%)
+2026-06-02 00:29:22 | INFO     | Loaded 2024-10-metropolitan-street.csv — 100,785 rows
+2026-06-02 00:29:23 | INFO     | Loaded 2024-10-west-midlands-street.csv — 29,074 rows
+2026-06-02 00:29:23 | INFO     | Loaded 2024-11-metropolitan-street.csv — 98,011 rows
+2026-06-02 00:29:24 | INFO     | Loaded 2024-11-west-midlands-street.csv — 26,571 rows
+2026-06-02 00:29:25 | INFO     | Loaded 2024-12-metropolitan-street.csv — 91,065 rows
+2026-06-02 00:29:25 | INFO     | Loaded 2024-12-west-midlands-street.csv — 25,723 rows
+2026-06-02 00:29:26 | INFO     | Loaded 2025-01-metropolitan-street.csv — 86,952 rows
+2026-06-02 00:29:27 | INFO     | Loaded 2025-01-west-midlands-street.csv — 25,601 rows
+2026-06-02 00:29:28 | INFO     | Loaded 2025-02-metropolitan-street.csv — 83,660 rows
+2026-06-02 00:29:28 | INFO     | Loaded 2025-02-west-midlands-street.csv — 24,624 rows
+2026-06-02 00:29:29 | INFO     | Loaded 2025-03-metropolitan-street.csv — 93,571 rows
+2026-06-02 00:29:30 | INFO     | Loaded 2025-03-west-midlands-street.csv — 27,967 rows
+2026-06-02 00:29:30 | INFO     | Loaded 2025-04-metropolitan-street.csv — 93,211 rows
+2026-06-02 00:29:31 | INFO     | Loaded 2025-04-west-midlands-street.csv — 27,296 rows
+2026-06-02 00:29:32 | INFO     | Loaded 2025-05-metropolitan-street.csv — 99,386 rows
+2026-06-02 00:29:32 | INFO     | Progress: 26/48 files (54.2%)
+2026-06-02 00:29:32 | INFO     | Loaded 2025-05-west-midlands-street.csv — 28,292 rows
+2026-06-02 00:29:33 | INFO     | Loaded 2025-06-metropolitan-street.csv — 100,914 rows
+2026-06-02 00:29:34 | INFO     | Loaded 2025-06-west-midlands-street.csv — 28,708 rows
+2026-06-02 00:29:34 | INFO     | Loaded 2025-07-metropolitan-street.csv — 106,677 rows
+2026-06-02 00:29:35 | INFO     | Loaded 2025-07-west-midlands-street.csv — 29,191 rows
+2026-06-02 00:29:36 | INFO     | Loaded 2025-08-metropolitan-street.csv — 99,050 rows
+2026-06-02 00:29:37 | INFO     | Loaded 2025-08-west-midlands-street.csv — 27,312 rows
+2026-06-02 00:29:37 | INFO     | Loaded 2025-09-metropolitan-street.csv — 93,280 rows
+2026-06-02 00:29:38 | INFO     | Loaded 2025-09-west-midlands-street.csv — 26,066 rows
+2026-06-02 00:29:39 | INFO     | Loaded 2025-10-metropolitan-street.csv — 98,545 rows
+2026-06-02 00:29:39 | INFO     | Loaded 2025-10-west-midlands-street.csv — 27,012 rows
+2026-06-02 00:29:40 | INFO     | Loaded 2025-11-metropolitan-street.csv — 94,209 rows
+2026-06-02 00:29:41 | INFO     | Loaded 2025-11-west-midlands-street.csv — 25,815 rows
+2026-06-02 00:29:42 | INFO     | Progress: 40/48 files (83.3%)
+2026-06-02 00:29:42 | INFO     | Loaded 2025-12-metropolitan-street.csv — 90,961 rows
+2026-06-02 00:29:42 | INFO     | Loaded 2025-12-west-midlands-street.csv — 24,353 rows
+2026-06-02 00:29:43 | INFO     | Loaded 2026-01-metropolitan-street.csv — 86,692 rows
+2026-06-02 00:29:44 | INFO     | Loaded 2026-01-west-midlands-street.csv — 24,341 rows
+2026-06-02 00:29:44 | INFO     | Loaded 2026-02-metropolitan-street.csv — 84,636 rows
+2026-06-02 00:29:45 | INFO     | Loaded 2026-02-west-midlands-street.csv — 23,783 rows
+2026-06-02 00:29:46 | INFO     | Loaded 2026-03-metropolitan-street.csv — 92,801 rows
+2026-06-02 00:29:47 | INFO     | Loaded 2026-03-west-midlands-street.csv — 27,190 rows
+2026-06-02 00:29:47 | INFO     | Processed : 48 | Skipped: 0 | Errors: 0
+2026-06-02 00:29:47 | INFO     | Combining all files into master dataset...
+2026-06-02 00:29:47 | INFO     | Master dataset: 2,927,864 rows × 15 columns
+2026-06-02 00:29:47 | INFO     | Running aggregations...
+2026-06-02 00:29:50 | INFO     | Exporting CSV outputs...

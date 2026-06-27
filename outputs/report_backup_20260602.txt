@@ -1,0 +1,40 @@
+============================================================
+UK POLICE CRIME DATA — SUMMARY REPORT
+Generated  : 2026-06-02 00:33:58
+============================================================
+
+Files processed : 48
+Total records   : 2,927,864
+Forces          : metropolitan, west-midlands
+Top crime type  : Violence And Sexual Offences
+
+RECORDS BY FORCE
+----------------------------------------
+metropolitan                  :  2,270,097
+west-midlands                 :    657,767
+
+TOP 5 CRIME TYPES BY FORCE
+----------------------------------------
+
+metropolitan:
+  Violence And Sexual Offences            :  527,960
+  Anti-Social Behaviour                   :  467,162
+  Other Theft                             :  203,595
+  Theft From The Person                   :  177,071
+  Vehicle Crime                           :  175,084
+
+west-midlands:
+  Violence And Sexual Offences            :  264,838
+  Shoplifting                             :   64,569
+  Vehicle Crime                           :   56,663
+  Criminal Damage And Arson               :   50,194
+  Anti-Social Behaviour                   :   47,540
+
+YEAR-ON-YEAR TOTALS
+----------------------------------------
+  2024 | metropolitan                  :    865,552
+  2024 | west-midlands                 :    260,216
+  2025 | metropolitan                  :  1,140,416
+  2025 | west-midlands                 :    322,237
+  2026 | metropolitan                  :    264,129
+  2026 | west-midlands                 :     75,314
